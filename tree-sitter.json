@@ -14,10 +14,10 @@
   "metadata": {
     "version": "0.1.0",
     "description": "A tree-sitter grammar for diffs",
-  "license": "MIT",
+    "license": "MIT",
     "authors": [
       {
-        "name": "the-mikedavis"
+        "name": "originally-from: the-mikedavis"
       }
     ],
     "links": {

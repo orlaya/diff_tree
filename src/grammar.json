@@ -98,8 +98,81 @@
         {
           "type": "SYMBOL",
           "name": "comment"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "header_field"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "frontmatter_delimiter"
         }
       ]
+    },
+    "header_field": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "FIELD",
+          "name": "name",
+          "content": {
+            "type": "ALIAS",
+            "content": {
+              "type": "CHOICE",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": "source"
+                },
+                {
+                  "type": "STRING",
+                  "value": "expression"
+                }
+              ]
+            },
+            "named": true,
+            "value": "header_name"
+          }
+        },
+        {
+          "type": "FIELD",
+          "name": "delimiter",
+          "content": {
+            "type": "ALIAS",
+            "content": {
+              "type": "STRING",
+              "value": ":"
+            },
+            "named": true,
+            "value": "header_colon"
+          }
+        },
+        {
+          "type": "FIELD",
+          "name": "value",
+          "content": {
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "ALIAS",
+                "content": {
+                  "type": "PATTERN",
+                  "value": "[^\\r\\n]+"
+                },
+                "named": true,
+                "value": "header_value"
+              },
+              {
+                "type": "BLANK"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "frontmatter_delimiter": {
+      "type": "STRING",
+      "value": "———"
     },
     "block": {
       "type": "PREC_RIGHT",

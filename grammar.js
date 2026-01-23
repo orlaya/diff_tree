@@ -26,8 +26,19 @@ export default grammar({
         $.addition,
         $.deletion,
         $.context,
-        $.comment
+        $.comment,
+        $.header_field,
+        $.frontmatter_delimiter
       ),
+
+    header_field: ($) =>
+      seq(
+        field("name", alias(choice("source", "expression"), $.header_name)),
+        field("delimiter", alias(":", $.header_colon)),
+        field("value", optional(alias(ANYTHING, $.header_value)))
+      ),
+
+    frontmatter_delimiter: ($) => "———",
 
     block: ($) =>
       prec.right(
