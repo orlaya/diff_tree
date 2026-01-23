@@ -1,6 +1,7 @@
 {
   "name": "diff_tree",
   "version": "0.1.0",
+  "type": "module",
   "description": "diff with zed diff.plus & diff.minus highlighting",
   "main": "bindings/node",
   "types": "bindings/node",
