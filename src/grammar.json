@@ -127,6 +127,10 @@
                 {
                   "type": "STRING",
                   "value": "expression"
+                },
+                {
+                  "type": "STRING",
+                  "value": "name"
                 }
               ]
             },
