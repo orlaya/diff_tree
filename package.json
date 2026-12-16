@@ -1,24 +1,24 @@
 {
-  "name": "diff_tree",
-  "version": "0.1.0",
-  "type": "module",
-  "description": "diff with zed diff.plus & diff.minus highlighting",
-  "main": "bindings/node",
-  "types": "bindings/node",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/orlaya/diff_tree.git"
-  },
-  "author": "orlaya",
-  "license": "MIT",
-  "devDependencies": {
-    "tree-sitter-cli": "^0.23.0"
-  },
-  "tree-sitter": [
-    {
-      "file-types": [
-        "diff"
-      ]
-    }
-  ]
+   "name": "diff_tree",
+   "version": "0.1.0",
+   "description": "diff with zed diff.plus & diff.minus highlighting",
+   "license": "MIT",
+   "author": "orlaya",
+   "repository": {
+      "type": "git",
+      "url": "git+https://github.com/orlaya/diff_tree.git"
+   },
+   "type": "module",
+   "main": "bindings/node",
+   "types": "bindings/node",
+   "devDependencies": {
+      "tree-sitter-cli": "^0.23.0"
+   },
+   "tree-sitter": [
+      {
+         "file-types": [
+            "diff"
+         ]
+      }
+   ]
 }

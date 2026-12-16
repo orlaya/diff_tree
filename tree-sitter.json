@@ -1,27 +1,25 @@
 {
-  "grammars": [
-    {
-      "name": "diff",
-      "path": ".",
-      "scope": "source.diff",
-      "injection-regex": "^diff$",
-      "file-types": [
-        "diff"
-      ],
-      "highlights": "queries/highlights.scm"
-    }
-  ],
-  "metadata": {
-    "version": "0.1.0",
-    "description": "A tree-sitter grammar for diffs",
-    "license": "MIT",
-    "authors": [
+   "grammars": [
       {
-        "name": "originally-from: the-mikedavis"
+         "name": "diff",
+         "path": ".",
+         "scope": "source.diff",
+         "injection-regex": "^diff$",
+         "file-types": ["diff"],
+         "highlights": "queries/highlights.scm"
       }
-    ],
-    "links": {
-      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-diff"
-    }
-  }
+   ],
+   "metadata": {
+      "version": "0.1.0",
+      "description": "A tree-sitter grammar for diffs",
+      "license": "MIT",
+      "authors": [
+         {
+            "name": "originally-from: the-mikedavis"
+         }
+      ],
+      "links": {
+         "repository": "https://github.com/tree-sitter-grammars/tree-sitter-diff"
+      }
+   }
 }
